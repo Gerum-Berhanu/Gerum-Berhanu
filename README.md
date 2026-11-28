@@ -1,13 +1,15 @@
-Computer Science student based in Addis Ababa, focusing on software engineering, data science, and machine learning.
+Backend engineer focused on building reliable APIs and maintainable backend systems.
 
-### 🛠️ Tech & Focus
-* **Primary Backend Focus:** Python (**FastAPI** - currently doubling down on building performant backend services)
-* **Stack Experience:** Python (Flask), JS, PHP, MySQL, HTML5, TailwindCSS
-* **Interests:** Math, Machine Learning, Data Engineering
+### 🛠️ Core Stack
 
-### 🚀 Projects & Works
-* **[Codopia](https://codopia.free.nf/)** – A platform for developers to share, showcase, and review projects.
-* **[Oblivion](https://youtu.be/DOn43ncmO4c?si=xWjz4iSpPD7mCjvP)** – An original synthwave track.
+- **Language & Framework:** Python, FastAPI
+- **Database:** PostgreSQL
+- **Caching & Messaging:** Redis, RabbitMQ, Celery
+- **Infrastructure & Tools:** Docker, Git, Linux
+
+### 🚀 Featured Project
+
+- **[taskman](https://github.com/Gerum-Berhanu/taskman):** A workspace-scoped Task Management REST API featuring JWT authentication, refresh-token rotation with device-aware session management, Lua-backed Redis rate limiting, PostgreSQL migrations, structured JSON logging, and asynchronous background processing with Celery and RabbitMQ.
 
 ---
 
